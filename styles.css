@@ -1,0 +1,298 @@
+/* =========================
+   RESET & VARIABLES
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --strong-cyan: hsl(171, 66%, 44%);
+  --light-blue: hsl(233, 100%, 69%);
+  --dark-grayish-blue: hsl(210, 10%, 33%);
+  --grayish-blue: hsl(201, 11%, 66%);
+}
+
+body {
+  font-family: 'Bai Jamjuree', sans-serif;
+  text-align: center;
+  color: var(--dark-grayish-blue);
+  line-height: 1.6;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.hero {
+  padding: 6rem 1rem 4rem;
+  background: url(images/bg-header-desktop.png) no-repeat center top;
+}
+
+.logo {
+  margin-bottom: 2.5rem;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: 0 auto 2.5rem;
+  color: var(--grayish-blue);
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 0.9rem 2.2rem;
+  border-radius: 30px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+  transition: opacity 0.3s ease;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.ios {
+  background-color: var(--strong-cyan);
+}
+
+.mac {
+  background-color: var(--light-blue);
+}
+
+/* =========================
+   GENERIC SECTIONS
+========================= */
+section {
+  padding: 6rem 1rem;
+}
+
+.section-text {
+  max-width: 650px;
+  margin: 1rem auto 4rem;
+  color: var(--grayish-blue);
+}
+
+/* =========================
+   FEATURES SECTION
+========================= */
+.features {
+  padding-top: 5rem;
+}
+
+.feature-content {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: center;
+  max-width: 1200px;
+  margin: 5rem auto 0;
+  gap: 5rem;
+}
+
+.computer-img {
+  width: 100%;
+  transform: translateX(-90px);
+}
+
+.feature-text {
+  max-width: 360px;
+  text-align: left;
+}
+
+.feature-text h3 {
+  margin-top: 2.5rem;
+  font-size: 1.1rem;
+}
+
+.feature-text h3:first-child {
+  margin-top: 0;
+}
+
+.feature-text p {
+  margin-top: 0.6rem;
+  font-size: 0.95rem;
+  color: var(--grayish-blue);
+  line-height: 1.8;
+}
+
+/* =========================
+   ACCESS SECTION
+========================= */
+.access {
+  padding: 6rem 1rem;
+}
+
+.devices-img {
+  width: 65%;
+  margin-top: 4rem;
+}
+
+/* =========================
+   WORKFLOW SECTION
+========================= */
+.workflow {
+  padding: 6rem 1rem;
+}
+
+.workflow-items {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3rem;
+  max-width: 1100px;
+  margin: 4rem auto 0;
+}
+
+.workflow-item img {
+  margin-bottom: 2rem;
+}
+
+.workflow-item h3 {
+  margin-bottom: 1rem;
+}
+
+.workflow-item p {
+  font-size: 0.95rem;
+  color: var(--grayish-blue);
+}
+
+/* =========================
+   COMPANY LOGOS
+========================= */
+.companies {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1100px;
+  margin: 6rem auto;
+  padding: 0 1rem;
+  flex-wrap: wrap;
+}
+
+.companies img {
+  width: 120px;
+  opacity: 0.6;
+}
+
+/* =========================
+   CTA SECTION
+========================= */
+.cta {
+  padding: 6rem 1rem 7rem;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  background-color: #f5f6f8;
+}
+
+.footer {
+  padding: 3rem 1rem;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  max-width: 1100px;
+  margin: auto;
+  gap: 3rem;
+}
+
+.footer-logo {
+  width: 55px;
+}
+
+.footer-links {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 1rem 4rem;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: var(--dark-grayish-blue);
+}
+
+.footer-links a:hover {
+  color: var(--strong-cyan);
+}
+
+.socials a {
+  margin: 0 0.5rem;
+}
+
+.socials img {
+  width: 24px;
+}
+
+.socials img:hover {
+  filter: invert(54%) sepia(60%) saturate(393%) hue-rotate(130deg);
+}
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+  .hero {
+    background: url(images/bg-header-mobile.png) no-repeat center top;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .feature-content {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .computer-img {
+    transform: translateX(0);
+    width: 90%;
+    margin: auto;
+  }
+
+  .feature-text {
+    text-align: center;
+    margin-top: 3rem;
+  }
+
+  .devices-img {
+    width: 90%;
+  }
+
+  .workflow-items {
+    grid-template-columns: 1fr;
+  }
+
+  .companies {
+    justify-content: center;
+    gap: 3rem;
+  }
+
+  .footer {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-links {
+    grid-template-columns: 1fr;
+  }
+}
